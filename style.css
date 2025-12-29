@@ -1,0 +1,149 @@
+.hamburger {
+  display: block;
+  cursor: pointer;
+}
+
+.bar {
+  width: 25px;
+  height: 3px;
+  background: white;
+  margin: 3px 0;
+  transition: 0.3s;
+}
+
+.buttons-container {
+  display: flex;
+  gap: 5px;
+}
+
+@media (max-width: 900px) {
+  .navdiv ul {
+    display: none;
+  }
+
+  .image-container {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 40px auto;
+  }
+
+  .hero-image {
+    max-width: 100%;
+    border-radius: 10px;
+  }
+
+  ul {
+    display: none !important;
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: crimson;
+    flex-direction: column;
+    padding: 20px 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    z-index: 999;
+    margin: 0;
+  }
+
+  ul.active {
+    display: flex !important;
+  }
+
+  li {
+    margin: 15px 0;
+    text-align: center;
+    display: block !important;
+  }
+
+  li a {
+    font-size: 20px !important;
+    padding: 12px !important;
+  }
+
+  button {
+    display: none !important;
+  }
+
+  .logo a {
+    font-size: 28px !important;
+  }
+
+  .navdiv {
+    padding: 10px 0;
+  }
+}
+
+li a:hover {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+
+li a.active {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 5px;
+}
+
+.image-container {
+  text-align: center;
+  margin-left: 600px;
+  margin-right: 500px;
+  margin-bottom: 30px;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.text {
+  max-width: 900px;
+  margin: 20px auto;
+  font-family: Roboto, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  padding: 0 15px;
+}
+
+ul.text {
+  list-style: disc !important;
+  display: block !important;
+  margin-left: 500px;
+  margin-right: 400px;
+}
+
+ul.text li {
+  list-style: disc !important;
+  display: list-item !important;
+}
+
+.header {
+  color: crimson;
+  font-size: 40px;
+  font-variant: small-caps;
+  font-family: "Inter", sans-serif;
+  margin-left: 500px;
+  margin-right: 400px;
+}
+
+.navdiv ul {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.hamburger {
+  display: none;
+}
+
+.bar {
+  display: block;
+  width: 25px;
+  height: 3px;
+  margin: 5px auto;
+  background-color: white;
+}
